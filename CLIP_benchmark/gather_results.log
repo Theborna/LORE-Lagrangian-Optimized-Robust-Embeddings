@@ -1,0 +1,130 @@
+2025-04-20 19:56:36,292 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 19:56:36,294 - INFO - Found 295 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 19:56:36,318 - INFO - Successfully processed 295 of 295 files
+2025-04-20 19:56:36,322 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 19:56:36,330 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 19:56:36,334 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-20 19:56:36,341 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-20 19:56:36,341 - INFO - Finished processing results
+2025-04-20 20:04:22,287 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:04:22,288 - INFO - Found 299 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:04:22,293 - INFO - Successfully processed 299 of 299 files
+2025-04-20 20:04:22,297 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 20:04:22,298 - INFO - Clean evaluation - Overall average accuracy: 0.5605
+2025-04-20 20:04:22,300 - INFO - Clean averages saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_clean_averages.csv
+2025-04-20 20:04:22,304 - INFO - Adversarial averages saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_adv_averages.csv
+2025-04-20 20:04:22,306 - INFO - Summary for attack epsilon 1.0 saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_adv_eps1.0_averages.csv
+2025-04-20 20:04:22,307 - INFO - Summary for attack epsilon 2.0 saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_adv_eps2.0_averages.csv
+2025-04-20 20:04:22,309 - INFO - Summary for attack epsilon 4.0 saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_adv_eps4.0_averages.csv
+2025-04-20 20:04:22,313 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 20:04:22,317 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-20 20:04:22,321 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-20 20:04:22,321 - INFO - Finished processing results
+2025-04-20 20:15:17,465 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:15:17,466 - INFO - Found 304 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:15:17,475 - INFO - Successfully processed 304 of 304 files
+2025-04-20 20:15:17,479 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 20:15:17,487 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 20:15:17,505 - ERROR - Error creating summary files: Could not convert ['FARE' 'FARE' 'FARE' 'LORE' 'LORE' 'LORE'] to numeric
+2025-04-20 20:15:17,505 - INFO - Finished processing results
+2025-04-20 20:16:49,008 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:16:49,009 - INFO - Found 304 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:16:49,014 - INFO - Successfully processed 304 of 304 files
+2025-04-20 20:16:49,017 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 20:16:49,027 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 20:16:49,033 - ERROR - Error creating summary files: '<' not supported between instances of 'float' and 'str'
+2025-04-20 20:18:24,688 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:18:24,689 - INFO - Found 305 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:18:24,698 - INFO - Successfully processed 305 of 305 files
+2025-04-20 20:18:24,704 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 20:18:24,713 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 20:18:24,719 - ERROR - Error creating summary files: could not convert string to float: ''
+2025-04-20 20:18:24,719 - INFO - Finished processing results
+2025-04-20 20:25:58,038 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:25:58,040 - INFO - Found 309 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-20 20:25:58,048 - INFO - Successfully processed 309 of 309 files
+2025-04-20 20:25:58,053 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-20 20:25:58,062 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-20 20:25:58,116 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-20 20:25:58,134 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-20 20:25:58,135 - INFO - Finished processing results
+2025-04-24 07:05:15,681 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-24 07:05:15,683 - INFO - Found 468 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-24 07:05:15,696 - INFO - Successfully processed 468 of 468 files
+2025-04-24 07:05:15,703 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-24 07:05:15,711 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-24 07:05:15,765 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-24 07:05:15,783 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-24 07:05:15,783 - INFO - Finished processing results
+2025-04-24 07:06:23,532 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-24 07:06:23,534 - INFO - Found 468 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-24 07:06:23,547 - INFO - Successfully processed 468 of 468 files
+2025-04-24 07:06:23,553 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-24 07:06:23,562 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-24 07:06:23,616 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-24 07:06:23,634 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-24 07:06:23,634 - INFO - Finished processing results
+2025-04-25 14:39:30,619 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:39:30,622 - INFO - Found 669 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:39:30,642 - INFO - Successfully processed 669 of 669 files
+2025-04-25 14:39:30,651 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-25 14:39:30,659 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-25 14:39:30,715 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-25 14:39:30,734 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-25 14:39:30,734 - INFO - Finished processing results
+2025-04-25 14:43:11,789 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:43:11,791 - INFO - Found 672 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:43:11,802 - INFO - Successfully processed 672 of 672 files
+2025-04-25 14:43:11,807 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-25 14:43:11,812 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-25 14:43:11,843 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-25 14:43:11,854 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-25 14:43:11,854 - INFO - Finished processing results
+2025-04-25 14:45:45,215 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:45:45,217 - INFO - Found 673 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 14:45:45,236 - INFO - Successfully processed 673 of 673 files
+2025-04-25 14:45:45,244 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-25 14:45:45,253 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-25 14:45:45,308 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-25 14:45:45,320 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-25 14:45:45,320 - INFO - Finished processing results
+2025-04-25 21:10:54,214 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 21:10:54,217 - INFO - Found 855 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 21:10:54,241 - INFO - Successfully processed 855 of 855 files
+2025-04-25 21:10:54,251 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-25 21:10:54,260 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-25 21:10:54,314 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-25 21:10:54,333 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-25 21:10:54,333 - INFO - Finished processing results
+2025-04-25 21:37:07,882 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 21:37:07,884 - INFO - Found 869 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-25 21:37:07,899 - INFO - Successfully processed 869 of 869 files
+2025-04-25 21:37:07,906 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-25 21:37:07,911 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-25 21:37:07,942 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-25 21:37:07,953 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-25 21:37:07,953 - INFO - Finished processing results
+2025-04-26 11:15:42,025 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-26 11:15:42,027 - INFO - Found 728 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/final
+2025-04-26 11:15:42,048 - INFO - Successfully processed 728 of 728 files
+2025-04-26 11:15:42,057 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-04-26 11:15:42,066 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-04-26 11:15:42,119 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-04-26 11:15:42,138 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-04-26 11:15:42,138 - INFO - Finished processing results
+2025-05-13 18:50:10,054 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/large_eps_agr
+2025-05-13 18:50:10,055 - INFO - Found 372 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/large_eps_agr
+2025-05-13 18:50:10,067 - INFO - Successfully processed 372 of 372 files
+2025-05-13 18:50:10,073 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-05-13 18:50:10,083 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-05-13 18:50:10,146 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-05-13 18:50:10,174 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-05-13 18:50:10,174 - INFO - Finished processing results
+2025-05-14 13:50:41,843 - INFO - Starting to gather results from /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/large_eps_agr
+2025-05-14 13:50:41,845 - INFO - Found 546 JSON files in /YOUR_ROOT_PATH/CLIP_benchmark/results/ViT-B-32/large_eps_agr
+2025-05-14 13:50:41,862 - INFO - Successfully processed 546 of 546 files
+2025-05-14 13:50:41,869 - INFO - Detailed results saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis.csv
+2025-05-14 13:50:41,879 - INFO - Clean summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_clean.csv
+2025-05-14 13:50:41,943 - INFO - Adversarial summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_adv.csv
+2025-05-14 13:50:41,970 - INFO - AA level summary saved to /YOUR_ROOT_PATH/CLIP_benchmark/results_analysis_summary_aa_levels.csv
+2025-05-14 13:50:41,971 - INFO - Finished processing results

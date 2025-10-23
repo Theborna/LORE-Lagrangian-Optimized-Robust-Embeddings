@@ -1,0 +1,13 @@
+wds/vtab/cifar10
+stl10
+wds/vtab/cifar100
+wds/cars
+caltech101
+pets
+flowers
+dtd
+eurosat
+wds/fgvc_aircraft
+wds/vtab/pcam
+wds/imagenet-r
+wds/imagenet_sketch

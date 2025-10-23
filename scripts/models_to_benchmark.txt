@@ -1,0 +1,1 @@
+/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-convnext-imagenet100/CLIP-convnext-base_openai_imagenet100_l2_pgd_FARE_conv_eps1_Rp89P/checkpoints/final.pt

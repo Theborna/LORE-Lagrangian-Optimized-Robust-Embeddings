@@ -1,0 +1,7 @@
+data/
+checkpoints/
+benchmark_results/
+wandb/
+CLIP_benchmark/results/
+https:/
+*.pt

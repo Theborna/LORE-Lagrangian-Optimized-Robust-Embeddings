@@ -1,0 +1,3 @@
+ViT-B-32,/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-imagenet/rho0.2/ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps6_izJce_ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps6_izJce.pt
+ViT-B-32,/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-imagenet/new_models/ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps8_pDe5N_ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps8_pDe5N.pt
+ViT-B-32,/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-imagenet/new_models/ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps10_eDNO6_ViT-B-32_openai_imagenet_l2_pgd_FARE_base_eps10_eDNO6.pt

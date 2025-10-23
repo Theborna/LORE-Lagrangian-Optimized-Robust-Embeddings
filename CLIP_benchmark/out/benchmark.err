@@ -1,0 +1,1017 @@
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+ 10%|█         | 1/10 [00:00<00:01,  6.27it/s]
+/YOUR_ROOT_PATH
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 278.04it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 13%|█▎        | 13/100 [00:00<00:00, 128.69it/s]
+ 27%|██▋       | 27/100 [00:00<00:00, 133.98it/s]
+ 41%|████      | 41/100 [00:00<00:00, 134.98it/s]
+/YOUR_ROOT_PATH
+ 69%|██████▉   | 69/100 [00:00<00:00, 136.37it/s]
+/YOUR_ROOT_PATH
+ 97%|█████████▋| 97/100 [00:00<00:00, 137.12it/s]
+100%|██████████| 100/100 [00:00<00:00, 136.08it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+/YOUR_ROOT_PATH
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/196 [00:00<?, ?it/s]
+/YOUR_ROOT_PATH
+ 27%|██▋       | 52/196 [00:00<00:00, 256.42it/s]
+ 40%|███▉      | 78/196 [00:00<00:00, 254.04it/s]
+ 53%|█████▎    | 104/196 [00:00<00:00, 255.45it/s]
+ 66%|██████▋   | 130/196 [00:00<00:00, 256.32it/s]
+ 80%|███████▉  | 156/196 [00:00<00:00, 256.73it/s]
+ 93%|█████████▎| 182/196 [00:00<00:00, 256.81it/s]
+/YOUR_ROOT_PATH
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/datasets/builder.py:363: UserWarning: split argument ignored for `caltech101`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 10%|▉         | 10/102 [00:00<00:00, 96.04it/s]
+/YOUR_ROOT_PATH
+ 29%|██▉       | 30/102 [00:00<00:00, 96.95it/s]
+ 39%|███▉      | 40/102 [00:00<00:00, 97.12it/s]
+ 49%|████▉     | 50/102 [00:00<00:00, 97.23it/s]
+ 59%|█████▉    | 60/102 [00:00<00:00, 97.38it/s]
+/YOUR_ROOT_PATH
+ 78%|███████▊  | 80/102 [00:00<00:00, 97.73it/s]
+ 88%|████████▊ /home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation b/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+/YOUR_ROOT_PATHpu'))
+
+  0%|          | 0/37 [00:00<?, ?it/s]
+ 89%|████████▉ | 33/37 [00:00<00:00, 327.61it/s]
+100%|██████████| 37/37 [00:00<00:00, 327.44it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 32%|███▏      | 33/102 [00:00<00:00, 324.10it/s]
+ 66%|██████▌   | 67/102 [00:00<00:00, 330.07it/s]
+ 99%|█████████▉| 101/102 [00:00<00:00, 332.00it/s]
+/YOUR_ROOT_PATH
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/47 [00:00<?, ?it/s]
+ 55%|█████▌    | 26/47 [00:00<00:00, 259.05it/s]
+/YOUR_ROOT_PATH
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/datasets/builder.py:383: UserWarning: split argument ignored for `eurosat`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 275.19it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/YOUR_ROOT_PATH/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 29%|██▉       | 29/100 [00:00<00:00, 288.05it/s]
+ 59%|█████▉    | 59/100 [00:00<00:00, 291.46it/s]
+ 89%|████████▉ | 89/100 [00:00<00:00, 291.73it/s]
+/YOUR_ROOT_PATH
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|██████████| 2/2 [00:00<00:00, 185.30it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/YOUR_ROOT_PATH
+  0%|          | 0/200 [00:00<?, ?it/s]
+  2%|▎         | 5/200 [00:00<00:04, 44.91it/s]
+  5%|▌         | 10/200 [00:00<00:04, 45.99it/s]
+  8%|▊         | 15/200 [00:00<00:04, 46.24it/s]
+/YOUR_ROOT_PATH
+ 12%|█▎        | 25/200 [00:00<00:03, 46.64it/s]
+/YOUR_ROOT_PATH
+ 18%|█▊        | 35/200 [00:00<00:03, 46.68it/s]
+ 20%|██        | 40/200 [00:00<00:03, 46.64it/s]
+ 22%|██▎       | 45/200 [00:00<00:03, 46.63it/s]
+ 25%|██▌       | 50/200 [00:01<00:03, 46.59it/s]
+/YOUR_ROOT_PATH
+ 31%|███       | 62/200 [00:01<00:02, 49.99it/s]
+ 34%|███▍      | 68/200 [00:01<00:02, 50.97it/s]
+ 37%|███▋      | 74/200 [00:01<00:02, 51.69it/s]
+ 40%|████      | 80/200 [00:01<00:02, 52.24it/s]
+/YOUR_ROOT_PATH
+ 46%|████▌     | 92/200 [00:01<00:02, 52.80it/s]
+ 49%|████▉     | 98/200 [00:01<00:01, 53.02it/s]
+ 52%|█████▏    | 104/200 [00:02<00:01, 53.22it/s]
+ 55%|█████▌    | 110/200 [00:02<00:01, 53.32it/s]
+/YOUR_ROOT_PATH
+ 61%|██████    | 122/200 [00:02<00:01, 53.40it/s]
+ 64%|██████▍   | 128/200 [00:02<00:01, 53.44it/s]
+ 67%|██████▋   | 134/200 [00:02<00:01, 53.46it/s]
+ 70%|███████   | 140/200 [00:02<00:01, 53.35it/s]
+ 73%|███████▎  | 146/200 [00:02<00:01, 53.42it/s]
+ 76%|███████▌  | 152/200 [00:02<00:00, 53.47it/s]
+/YOUR_ROOT_PATH
+ 82%|████████▏ | 164/200 [00:03<00:00, 53.43it/s]
+ 85%|████████▌ | 170/200 [00:03<00:00, 53.42it/s]
+ 88%|████████▊ | 176/200 [00:03<00:00, 53.42it/s]
+ 91%|█████████ | 182/200 [00:03<00:00, 53.43it/s]
+ 94%|█████████▍| 188/200 [00:03<00:00, 53.42it/s]
+ 97%|█████████▋| 194/200 [00:03<00:00, 53.48it/s]
+/YOUR_ROOT_PATH
+100%|██████████| 200/200 [00:03<00:00, 51.49it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+/YOUR_ROOT_PATH
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+/YOUR_ROOT_PATH
+  1%|          | 12/1000 [00:00<00:18, 52.47it/s]
+  2%|▏         | 18/1000 [00:00<00:18, 52.73it/s]
+  2%|▏         | 24/1000 [00:00<00:18, 52.83it/s]
+  3%|▎         | 30/1000 [00:00<00:18, 52.77it/s]
+/YOUR_ROOT_PATH
+  4%|▍         | 42/1000 [00:00<00:18, 52.74it/s]
+  5%|▍         | 48/1000 [00:00<00:18, 52.61it/s]
+  5%|▌         | 54/1000 [00:01<00:17, 52.65it/s]
+  6%|▌         | 60/1000 [00:01<00:17, 52.66it/s]
+  7%|▋         | 66/1000 [00:01<00:17, 52.74it/s]
+  7%|▋         | 72/1000 [00:01<00:17, 52.76it/s]
+/YOUR_ROOT_PATH
+  8%|▊         | 84/1000 [00:01<00:17, 52.87it/s]
+/YOUR_ROOT_PATH
+ 10%|▉         | 96/1000 [00:01<00:17, 53.04it/s]
+ 10%|█         | 102/1000 [00:01<00:16, 53.07it/s]
+ 11%|█         | 108/1000 [00:02<00:16, 53.16it/s]
+ 11%|█▏        | 114/1000 [00:02<00:16, 53.22it/s]
+/YOUR_ROOT_PATH
+ 13%|█▎        | 126/1000 [00:02<00:16, 53.14it/s]
+ 13%|█▎        | 132/1000 [00:02<00:16, 53.15it/s]
+ 14%|█▍        | 138/1000 [00:02<00:16, 53.12it/s]
+ 14%|█▍        | 144/1000 [00:02<00:16, 53.13it/s]
+/YOUR_ROOT_PATH
+ 16%|█▌        | 156/1000 [00:02<00:15, 53.19it/s]
+ 16%|█▌        | 162/1000 [00:03<00:15, 53.12it/s]
+ 17%|█▋        | 168/1000 [00:03<00:15, 53.04it/s]
+ 17%|█▋        | 174/1000 [00:03<00:15, 53.03it/s]
+ 18%|█▊        | 180/1000 [00:03<00:15, 52.99it/s]
+ 19%|█▊        | 186/1000 [00:03<00:15, 52.94it/s]
+/YOUR_ROOT_PATH
+ 20%|█▉        | 198/1000 [00:03<00:15, 52.88it/s]
+ 20%|██        | 204/1000 [00:03<00:15, 52.76it/s]
+ 21%|██        | 210/1000 [00:03<00:14, 52.71it/s]
+ 22%|██▏       | 216/1000 [00:04<00:14, 52.80it/s]
+/YOUR_ROOT_PATH
+ 23%|██▎       | 228/1000 [00:04<00:14, 52.87it/s]
+/YOUR_ROOT_PATH
+ 24%|██▍       | 240/1000 [00:04<00:14, 52.87it/s]
+ 25%|██▍       | 246/1000 [00:04<00:14, 52.90it/s]
+ 25%|██▌       | 252/1000 [00:04<00:14, 52.94it/s]
+ 26%|██▌       | 258/1000 [00:04<00:13, 53.00it/s]
+/YOUR_ROOT_PATH
+ 27%|██▋       | 270/1000 [00:05<00:13, 52.93it/s]
+ 28%|██▊       | 276/1000 [00:05<00:13, 52.97it/s]
+ 28%|██▊       | 282/1000 [00:05<00:13, 53.07it/s]
+ 29%|██▉       | 288/1000 [00:05<00:13, 53.12it/s]
+/YOUR_ROOT_PATH
+ 30%|███       | 300/1000 [00:05<00:13, 53.23it/s]
+ 31%|███       | 306/1000 [00:05<00:13, 53.22it/s]
+ 31%|███       | 312/1000 [00:05<00:12, 53.30it/s]
+ 32%|███▏      | 318/1000 [00:06<00:12, 52.83it/s]
+/YOUR_ROOT_PATH
+ 33%|███▎      | 330/1000 [00:06<00:12, 52.71it/s]
+ 34%|███▎      | 336/1000 [00:06<00:12, 52.58it/s]
+ 34%|███▍      | 342/1000 [00:06<00:12, 52.36it/s]
+ 35%|███▍      | 348/1000 [00:06<00:12, 52.20it/s]
+ 35%|███▌      | 354/1000 [00:06<00:12, 52.38it/s]
+ 36%|███▌      | 360/1000 [00:06<00:12, 52.61it/s]
+/YOUR_ROOT_PATH
+ 37%|███▋      | 372/1000 [00:07<00:11, 52.98it/s]
+ 38%|███▊      | 378/1000 [00:07<00:11, 52.99it/s]
+ 38%|███▊      | 384/1000 [00:07<00:11, 52.84it/s]
+ 39%|███▉      | 390/1000 [00:07<00:11, 52.92it/s]
+ 40%|███▉      | 396/1000 [00:07<00:11, 53.01it/s]
+ 40%|████      | 402/1000 [00:07<00:11, 53.12it/s]
+ 41%|████      | 408/1000 [00:07<00:11, 53.18it/s]
+ 41%|████▏     | 414/1000 [00:07<00:11, 53.19it/s]
+ 42%|████▏     | 420/1000 [00:07<00:10, 53.18it/s]
+ 43%|████▎     | 426/1000 [00:08<00:10, 53.21it/s]
+ 43%|████▎     | 432/1000 [00:08<00:10, 53.27it/s]
+ 44%|████▍     | 438/1000 [00:08<00:10, 53.27it/s]
+ 44%|████▍     | 444/1000 [00:08<00:10, 53.16it/s]
+ 45%|████▌     | 450/1000 [00:08<00:10, 53.19it/s]
+ 46%|████▌     | 456/1000 [00:08<00:10, 53.23it/s]
+ 46%|████▌     | 462/1000 [00:08<00:10, 53.22it/s]
+ 47%|████▋     | 468/1000 [00:08<00:09, 53.21it/s]
+ 47%|████▋     | 474/1000 [00:08<00:09, 53.28it/s]
+ 48%|████▊     | 480/1000 [00:09<00:09, 53.24it/s]
+ 49%|████▊     | 486/1000 [00:09<00:09, 53.21it/s]
+ 49%|████▉     | 492/1000 [00:09<00:09, 53.20it/s]
+ 50%|████▉     | 498/1000 [00:09<00:09, 53.11it/s]
+ 50%|█████     | 504/1000 [00:09<00:09, 53.13it/s]
+ 51%|█████     | 510/1000 [00:09<00:09, 53.09it/s]
+ 52%|█████▏    | 516/1000 [00:09<00:09, 53.12it/s]
+ 52%|█████▏    | 522/1000 [00:09<00:08, 53.14it/s]
+ 53%|█████▎    | 528/1000 [00:09<00:08, 53.20it/s]
+ 53%|█████▎    | 534/1000 [00:10<00:08, 53.17it/s]
+ 54%|█████▍    | 540/1000 [00:10<00:08, 53.24it/s]
+ 55%|█████▍    | 546/1000 [00:10<00:08, 53.24it/s]
+ 55%|█████▌    | 552/1000 [00:10<00:08, 53.16it/s]
+ 56%|█████▌    | 558/1000 [00:10<00:08, 53.16it/s]
+ 56%|█████▋    | 564/1000 [00:10<00:08, 53.19it/s]
+ 57%|█████▋    | 570/1000 [00:10<00:08, 53.14it/s]
+ 58%|█████▊    | 576/1000 [00:10<00:07, 53.12it/s]
+ 58%|█████▊    | 582/1000 [00:10<00:07, 53.20it/s]
+ 59%|█████▉    | 588/1000 [00:11<00:07, 53.18it/s]
+ 59%|█████▉    | 594/1000 [00:11<00:07, 53.13it/s]
+ 60%|██████    | 600/1000 [00:11<00:07, 53.19it/s]
+ 61%|██████    | 606/1000 [00:11<00:07, 53.15it/s]
+ 61%|██████    | 612/1000 [00:11<00:07, 53.14it/s]
+ 62%|██████▏   | 618/1000 [00:11<00:07, 53.22it/s]
+ 62%|██████▏   | 624/1000 [00:11<00:07, 53.22it/s]
+ 63%|██████▎   | 630/1000 [00:11<00:06, 53.27it/s]
+ 64%|██████▎   | 636/1000 [00:11<00:06, 53.18it/s]
+ 64%|██████▍   | 642/1000 [00:12<00:06, 53.14it/s]
+ 65%|██████▍   | 648/1000 [00:12<00:06, 53.24it/s]
+ 65%|██████▌   | 654/1000 [00:12<00:06, 53.21it/s]
+ 66%|██████▌   | 660/1000 [00:12<00:06, 53.24it/s]
+ 67%|██████▋   | 666/1000 [00:12<00:06, 53.26it/s]
+ 67%|██████▋   | 672/1000 [00:12<00:06, 53.23it/s]
+ 68%|██████▊   | 678/1000 [00:12<00:06, 53.24it/s]
+ 68%|██████▊   | 684/1000 [00:12<00:05, 53.22it/s]
+ 69%|██████▉   | 690/1000 [00:13<00:05, 53.24it/s]
+ 70%|██████▉   | 696/1000 [00:13<00:05, 53.18it/s]
+ 70%|███████   | 702/1000 [00:13<00:05, 53.25it/s]
+ 71%|███████   | 708/1000 [00:13<00:05, 53.19it/s]
+ 71%|███████▏  | 714/1000 [00:13<00:05, 53.18it/s]
+ 72%|███████▏  | 720/1000 [00:13<00:05, 53.20it/s]
+ 73%|███████▎  | 726/1000 [00:13<00:05, 53.19it/s]
+ 73%|███████▎  | 732/1000 [00:13<00:05, 53.21it/s]
+ 74%|███████▍  | 738/1000 [00:13<00:04, 53.22it/s]
+ 74%|███████▍  | 744/1000 [00:14<00:04, 53.21it/s]
+ 75%|███████▌  | 750/1000 [00:14<00:04, 53.26it/s]
+ 76%|███████▌  | 756/1000 [00:14<00:04, 53.31it/s]
+ 76%|███████▌  | 762/1000 [00:14<00:04, 53.22it/s]
+ 77%|███████▋  | 768/1000 [00:14<00:04, 53.27it/s]
+ 77%|███████▋  | 774/1000 [00:14<00:04, 53.25it/s]
+ 78%|███████▊  | 780/1000 [00:14<00:04, 53.24it/s]
+ 79%|███████▊  | 786/1000 [00:14<00:04, 53.26it/s]
+ 79%|███████▉  | 792/1000 [00:14<00:03, 53.14it/s]
+ 80%|███████▉  | 798/1000 [00:15<00:03, 53.12it/s]
+ 80%|████████  | 804/1000 [00:15<00:03, 53.14it/s]
+ 81%|████████  | 810/1000 [00:15<00:03, 53.12it/s]
+ 82%|████████▏ | 816/1000 [00:15<00:03, 53.09it/s]
+ 82%|████████▏ | 822/1000 [00:15<00:03, 53.09it/s]
+ 83%|████████▎ | 828/1000 [00:15<00:03, 53.16it/s]
+ 83%|████████▎ | 834/1000 [00:15<00:03, 53.26it/s]
+ 84%|████████▍ | 840/1000 [00:15<00:03, 53.28it/s]
+ 85%|████████▍ | 846/1000 [00:15<00:02, 53.23it/s]
+ 85%|████████▌ | 852/1000 [00:16<00:02, 53.27it/s]
+ 86%|████████▌ | 858/1000 [00:16<00:02, 53.25it/s]
+ 86%|████████▋ | 864/1000 [00:16<00:02, 53.25it/s]
+ 87%|████████▋ | 870/1000 [00:16<00:02, 53.22it/s]
+ 88%|████████▊ | 876/1000 [00:16<00:02, 53.24it/s]
+ 88%|████████▊ | 882/1000 [00:16<00:02, 53.23it/s]
+ 89%|████████▉ | 888/1000 [00:16<00:02, 53.15it/s]
+ 89%|████████▉ | 894/1000 [00:16<00:01, 53.22it/s]
+ 90%|█████████ | 900/1000 [00:16<00:01, 53.22it/s]
+ 91%|█████████ | 906/1000 [00:17<00:01, 53.21it/s]
+ 91%|█████████ | 912/1000 [00:17<00:01, 53.23it/s]
+ 92%|█████████▏| 918/1000 [00:17<00:01, 53.19it/s]
+ 92%|█████████▏| 924/1000 [00:17<00:01, 53.20it/s]
+ 93%|█████████▎| 930/1000 [00:17<00:01, 53.27it/s]
+ 94%|█████████▎| 936/1000 [00:17<00:01, 53.29it/s]
+ 94%|█████████▍| 942/1000 [00:17<00:01, 53.28it/s]
+ 95%|█████████▍| 948/1000 [00:17<00:00, 53.29it/s]
+ 95%|█████████▌| 954/1000 [00:17<00:00, 53.32it/s]
+ 96%|█████████▌| 960/1000 [00:18<00:00, 53.29it/s]
+ 97%|█████████▋| 966/1000 [00:18<00:00, 53.33it/s]
+ 97%|█████████▋| 972/1000 [00:18<00:00, 53.38it/s]
+ 98%|█████████▊| 978/1000 [00:18<00:00, 53.40it/s]
+ 98%|█████████▊| 984/1000 [00:18<00:00, 53.39it/s]
+ 99%|█████████▉| 990/1000 [00:18<00:00, 53.37it/s]
+100%|█████████▉| 996/1000 [00:18<00:00, 53.27it/s]
+100%|██████████| 1000/1000 [00:18<00:00, 53.09it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 161.81it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 280.74it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 16%|█▌        | 16/100 [00:00<00:00, 156.40it/s]
+ 33%|███▎      | 33/100 [00:00<00:00, 161.54it/s]
+ 50%|█████     | 50/100 [00:00<00:00, 163.30it/s]
+ 67%|██████▋   | 67/100 [00:00<00:00, 164.00it/s]
+ 84%|████████▍ | 84/100 [00:00<00:00, 164.47it/s]
+100%|██████████| 100/100 [00:00<00:00, 163.75it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/196 [00:00<?, ?it/s]
+  8%|▊         | 16/196 [00:00<00:01, 151.45it/s]
+ 16%|█▋        | 32/196 [00:00<00:01, 147.48it/s]
+ 24%|██▍       | 47/196 [00:00<00:01, 145.20it/s]
+ 32%|███▏      | 62/196 [00:00<00:00, 144.63it/s]
+ 40%|███▉      | 78/196 [00:00<00:00, 147.40it/s]
+ 48%|████▊     | 95/196 [00:00<00:00, 151.81it/s]
+ 57%|█████▋    | 112/196 [00:00<00:00, 154.79it/s]
+ 66%|██████▌   | 129/196 [00:00<00:00, 157.75it/s]
+ 74%|███████▍  | 146/196 [00:00<00:00, 160.01it/s]
+ 83%|████████▎ | 163/196 [00:01<00:00, 161.40it/s]
+ 92%|█████████▏| 180/196 [00:01<00:00, 162.44it/s]
+100%|██████████| 196/196 [00:01<00:00, 156.47it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/datasets/builder.py:363: UserWarning: split argument ignored for `caltech101`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 12%|█▏        | 12/102 [00:00<00:00, 111.35it/s]
+ 24%|██▎       | 24/102 [00:00<00:00, 111.83it/s]
+ 35%|███▌      | 36/102 [00:00<00:00, 111.71it/s]
+ 47%|████▋     | 48/102 [00:00<00:00, 111.86it/s]
+ 59%|█████▉    | 60/102 [00:00<00:00, 111.93it/s]
+ 71%|███████   | 72/102 [00:00<00:00, 112.01it/s]
+ 82%|████████▏ | 84/102 [00:00<00:00, 112.01it/s]
+ 94%|█████████▍| 96/102 [00:00<00:00, 111.99it/s]
+100%|██████████| 102/102 [00:00<00:00, 111.87it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/37 [00:00<?, ?it/s]
+ 89%|████████▉ | 33/37 [00:00<00:00, 325.87it/s]
+100%|██████████| 37/37 [00:00<00:00, 326.32it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 20%|█▉        | 20/102 [00:00<00:00, 195.59it/s]
+ 40%|████      | 41/102 [00:00<00:00, 198.35it/s]
+ 61%|██████    | 62/102 [00:00<00:00, 199.39it/s]
+ 81%|████████▏ | 83/102 [00:00<00:00, 200.17it/s]
+100%|██████████| 102/102 [00:00<00:00, 199.69it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/47 [00:00<?, ?it/s]
+ 57%|█████▋    | 27/47 [00:00<00:00, 260.57it/s]
+100%|██████████| 47/47 [00:00<00:00, 258.25it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/datasets/builder.py:383: UserWarning: split argument ignored for `eurosat`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 279.68it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 18%|█▊        | 18/100 [00:00<00:00, 172.60it/s]
+ 36%|███▌      | 36/100 [00:00<00:00, 176.49it/s]
+ 54%|█████▍    | 54/100 [00:00<00:00, 176.84it/s]
+ 72%|███████▏  | 72/100 [00:00<00:00, 177.05it/s]
+ 90%|█████████ | 90/100 [00:00<00:00, 177.09it/s]
+100%|██████████| 100/100 [00:00<00:00, 176.62it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|██████████| 2/2 [00:00<00:00, 190.90it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+  3%|▎         | 6/200 [00:00<00:03, 51.02it/s]
+  6%|▌         | 12/200 [00:00<00:03, 52.23it/s]
+  9%|▉         | 18/200 [00:00<00:03, 52.59it/s]
+ 12%|█▏        | 24/200 [00:00<00:03, 52.85it/s]
+ 15%|█▌        | 30/200 [00:00<00:03, 52.97it/s]
+ 18%|█▊        | 36/200 [00:00<00:03, 53.01it/s]
+ 21%|██        | 42/200 [00:00<00:02, 53.00it/s]
+ 24%|██▍       | 48/200 [00:00<00:02, 53.01it/s]
+ 27%|██▋       | 54/200 [00:01<00:02, 52.88it/s]
+ 30%|███       | 60/200 [00:01<00:02, 52.93it/s]
+ 33%|███▎      | 66/200 [00:01<00:02, 52.93it/s]
+ 36%|███▌      | 72/200 [00:01<00:02, 52.93it/s]
+ 39%|███▉      | 78/200 [00:01<00:02, 53.05it/s]
+ 42%|████▏     | 84/200 [00:01<00:02, 53.16it/s]
+ 45%|████▌     | 90/200 [00:01<00:02, 53.12it/s]
+ 48%|████▊     | 96/200 [00:01<00:01, 53.12it/s]
+ 51%|█████     | 102/200 [00:01<00:01, 53.20it/s]
+ 54%|█████▍    | 108/200 [00:02<00:01, 53.25it/s]
+ 57%|█████▋    | 114/200 [00:02<00:01, 53.24it/s]
+ 60%|██████    | 120/200 [00:02<00:01, 53.27it/s]
+ 63%|██████▎   | 126/200 [00:02<00:01, 53.26it/s]
+ 66%|██████▌   | 132/200 [00:02<00:01, 53.32it/s]
+ 69%|██████▉   | 138/200 [00:02<00:01, 53.25it/s]
+ 72%|███████▏  | 144/200 [00:02<00:01, 53.19it/s]
+ 75%|███████▌  | 150/200 [00:02<00:00, 53.22it/s]
+ 78%|███████▊  | 156/200 [00:02<00:00, 53.24it/s]
+ 81%|████████  | 162/200 [00:03<00:00, 53.23it/s]
+ 84%|████████▍ | 168/200 [00:03<00:00, 53.19it/s]
+ 87%|████████▋ | 174/200 [00:03<00:00, 53.24it/s]
+ 90%|█████████ | 180/200 [00:03<00:00, 53.25it/s]
+ 93%|█████████▎| 186/200 [00:03<00:00, 53.26it/s]
+ 96%|█████████▌| 192/200 [00:03<00:00, 53.27it/s]
+ 99%|█████████▉| 198/200 [00:03<00:00, 53.29it/s]
+100%|██████████| 200/200 [00:03<00:00, 53.10it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+  0%|          | 5/1000 [00:00<00:22, 44.72it/s]
+  1%|          | 10/1000 [00:00<00:21, 46.05it/s]
+  2%|▏         | 15/1000 [00:00<00:21, 46.35it/s]
+  2%|▏         | 20/1000 [00:00<00:21, 46.56it/s]
+  2%|▎         | 25/1000 [00:00<00:20, 46.46it/s]
+  3%|▎         | 30/1000 [00:00<00:20, 46.50it/s]
+  4%|▎         | 35/1000 [00:00<00:20, 46.40it/s]
+  4%|▍         | 40/1000 [00:00<00:20, 46.45it/s]
+  4%|▍         | 45/1000 [00:00<00:20, 46.29it/s]
+  5%|▌         | 50/1000 [00:01<00:20, 46.29it/s]
+  6%|▌         | 55/1000 [00:01<00:20, 46.19it/s]
+  6%|▌         | 60/1000 [00:01<00:20, 46.27it/s]
+  6%|▋         | 65/1000 [00:01<00:20, 46.29it/s]
+  7%|▋         | 70/1000 [00:01<00:20, 46.22it/s]
+  8%|▊         | 75/1000 [00:01<00:19, 46.29it/s]
+  8%|▊         | 80/1000 [00:01<00:19, 46.38it/s]
+  8%|▊         | 85/1000 [00:01<00:19, 46.46it/s]
+  9%|▉         | 90/1000 [00:01<00:19, 46.45it/s]
+ 10%|▉         | 95/1000 [00:02<00:19, 46.59it/s]
+ 10%|█         | 100/1000 [00:02<00:19, 46.63it/s]
+ 10%|█         | 105/1000 [00:02<00:19, 47.04it/s]
+ 11%|█         | 111/1000 [00:02<00:18, 49.00it/s]
+ 12%|█▏        | 117/1000 [00:02<00:17, 50.34it/s]
+ 12%|█▏        | 123/1000 [00:02<00:17, 51.06it/s]
+ 13%|█▎        | 129/1000 [00:02<00:16, 51.70it/s]
+ 14%|█▎        | 135/1000 [00:02<00:16, 52.10it/s]
+ 14%|█▍        | 141/1000 [00:02<00:16, 52.39it/s]
+ 15%|█▍        | 147/1000 [00:03<00:16, 52.61it/s]
+ 15%|█▌        | 153/1000 [00:03<00:16, 52.77it/s]
+ 16%|█▌        | 159/1000 [00:03<00:15, 52.85it/s]
+ 16%|█▋        | 165/1000 [00:03<00:15, 52.85it/s]
+ 17%|█▋        | 171/1000 [00:03<00:15, 52.80it/s]
+ 18%|█▊        | 177/1000 [00:03<00:15, 52.85it/s]
+ 18%|█▊        | 183/1000 [00:03<00:15, 52.68it/s]
+ 19%|█▉        | 189/1000 [00:03<00:15, 52.57it/s]
+ 20%|█▉        | 195/1000 [00:03<00:15, 52.60it/s]
+ 20%|██        | 201/1000 [00:04<00:15, 52.67it/s]
+ 21%|██        | 207/1000 [00:04<00:15, 52.55it/s]
+ 21%|██▏       | 213/1000 [00:04<00:14, 52.60it/s]
+ 22%|██▏       | 219/1000 [00:04<00:14, 52.66it/s]
+ 22%|██▎       | 225/1000 [00:04<00:14, 52.69it/s]
+ 23%|██▎       | 231/1000 [00:04<00:14, 52.79it/s]
+ 24%|██▎       | 237/1000 [00:04<00:14, 52.85it/s]
+ 24%|██▍       | 243/1000 [00:04<00:14, 52.78it/s]
+ 25%|██▍       | 249/1000 [00:04<00:14, 52.87it/s]
+ 26%|██▌       | 255/1000 [00:05<00:14, 52.95it/s]
+ 26%|██▌       | 261/1000 [00:05<00:13, 52.96it/s]
+ 27%|██▋       | 267/1000 [00:05<00:13, 52.91it/s]
+ 27%|██▋       | 273/1000 [00:05<00:13, 52.81it/s]
+ 28%|██▊       | 279/1000 [00:05<00:13, 52.96it/s]
+ 28%|██▊       | 285/1000 [00:05<00:13, 53.00it/s]
+ 29%|██▉       | 291/1000 [00:05<00:13, 53.10it/s]
+ 30%|██▉       | 297/1000 [00:05<00:13, 53.17it/s]
+ 30%|███       | 303/1000 [00:06<00:13, 53.19it/s]
+ 31%|███       | 309/1000 [00:06<00:12, 53.19it/s]
+ 32%|███▏      | 315/1000 [00:06<00:12, 53.23it/s]
+ 32%|███▏      | 321/1000 [00:06<00:12, 53.25it/s]
+ 33%|███▎      | 327/1000 [00:06<00:12, 53.07it/s]
+ 33%|███▎      | 333/1000 [00:06<00:12, 53.13it/s]
+ 34%|███▍      | 339/1000 [00:06<00:12, 53.17it/s]
+ 34%|███▍      | 345/1000 [00:06<00:12, 53.20it/s]
+ 35%|███▌      | 351/1000 [00:06<00:12, 53.13it/s]
+ 36%|███▌      | 357/1000 [00:07<00:12, 53.17it/s]
+ 36%|███▋      | 363/1000 [00:07<00:11, 53.18it/s]
+ 37%|███▋      | 369/1000 [00:07<00:11, 53.17it/s]
+ 38%|███▊      | 375/1000 [00:07<00:11, 53.22it/s]
+ 38%|███▊      | 381/1000 [00:07<00:11, 53.04it/s]
+ 39%|███▊      | 387/1000 [00:07<00:11, 52.94it/s]
+ 39%|███▉      | 393/1000 [00:07<00:11, 52.98it/s]
+ 40%|███▉      | 399/1000 [00:07<00:11, 53.07it/s]
+ 40%|████      | 405/1000 [00:07<00:11, 53.08it/s]
+ 41%|████      | 411/1000 [00:08<00:11, 53.13it/s]
+ 42%|████▏     | 417/1000 [00:08<00:10, 53.18it/s]
+ 42%|████▏     | 423/1000 [00:08<00:10, 53.16it/s]
+ 43%|████▎     | 429/1000 [00:08<00:10, 53.22it/s]
+ 44%|████▎     | 435/1000 [00:08<00:10, 53.24it/s]
+ 44%|████▍     | 441/1000 [00:08<00:10, 53.14it/s]
+ 45%|████▍     | 447/1000 [00:08<00:10, 53.15it/s]
+ 45%|████▌     | 453/1000 [00:08<00:10, 53.18it/s]
+ 46%|████▌     | 459/1000 [00:08<00:10, 53.18it/s]
+ 46%|████▋     | 465/1000 [00:09<00:10, 53.26it/s]
+ 47%|████▋     | 471/1000 [00:09<00:09, 53.21it/s]
+ 48%|████▊     | 477/1000 [00:09<00:09, 53.27it/s]
+ 48%|████▊     | 483/1000 [00:09<00:09, 53.14it/s]
+ 49%|████▉     | 489/1000 [00:09<00:09, 53.18it/s]
+ 50%|████▉     | 495/1000 [00:09<00:09, 53.10it/s]
+ 50%|█████     | 501/1000 [00:09<00:09, 53.10it/s]
+ 51%|█████     | 507/1000 [00:09<00:09, 53.11it/s]
+ 51%|█████▏    | 513/1000 [00:09<00:09, 53.08it/s]
+ 52%|█████▏    | 519/1000 [00:10<00:09, 53.11it/s]
+ 52%|█████▎    | 525/1000 [00:10<00:08, 53.16it/s]
+ 53%|█████▎    | 531/1000 [00:10<00:08, 53.19it/s]
+ 54%|█████▎    | 537/1000 [00:10<00:08, 53.21it/s]
+ 54%|█████▍    | 543/1000 [00:10<00:08, 53.25it/s]
+ 55%|█████▍    | 549/1000 [00:10<00:08, 53.18it/s]
+ 56%|█████▌    | 555/1000 [00:10<00:08, 53.17it/s]
+ 56%|█████▌    | 561/1000 [00:10<00:08, 53.18it/s]
+ 57%|█████▋    | 567/1000 [00:10<00:08, 53.17it/s]
+ 57%|█████▋    | 573/1000 [00:11<00:08, 53.13it/s]
+ 58%|█████▊    | 579/1000 [00:11<00:07, 53.18it/s]
+ 58%|█████▊    | 585/1000 [00:11<00:07, 53.15it/s]
+ 59%|█████▉    | 591/1000 [00:11<00:07, 53.11it/s]
+ 60%|█████▉    | 597/1000 [00:11<00:07, 53.10it/s]
+ 60%|██████    | 603/1000 [00:11<00:07, 53.10it/s]
+ 61%|██████    | 609/1000 [00:11<00:07, 53.10it/s]
+ 62%|██████▏   | 615/1000 [00:11<00:07, 53.13it/s]
+ 62%|██████▏   | 621/1000 [00:11<00:07, 53.17it/s]
+ 63%|██████▎   | 627/1000 [00:12<00:07, 53.20it/s]
+ 63%|██████▎   | 633/1000 [00:12<00:06, 53.16it/s]
+ 64%|██████▍   | 639/1000 [00:12<00:06, 53.14it/s]
+ 64%|██████▍   | 645/1000 [00:12<00:06, 53.10it/s]
+ 65%|██████▌   | 651/1000 [00:12<00:06, 53.13it/s]
+ 66%|██████▌   | 657/1000 [00:12<00:06, 53.10it/s]
+ 66%|██████▋   | 663/1000 [00:12<00:06, 53.13it/s]
+ 67%|██████▋   | 669/1000 [00:12<00:06, 53.10it/s]
+ 68%|██████▊   | 675/1000 [00:13<00:06, 53.13it/s]
+ 68%|██████▊   | 681/1000 [00:13<00:06, 53.14it/s]
+ 69%|██████▊   | 687/1000 [00:13<00:05, 53.16it/s]
+ 69%|██████▉   | 693/1000 [00:13<00:05, 53.06it/s]
+ 70%|██████▉   | 699/1000 [00:13<00:05, 53.15it/s]
+ 70%|███████   | 705/1000 [00:13<00:05, 53.13it/s]
+ 71%|███████   | 711/1000 [00:13<00:05, 53.13it/s]
+ 72%|███████▏  | 717/1000 [00:13<00:05, 53.14it/s]
+ 72%|███████▏  | 723/1000 [00:13<00:05, 53.13it/s]
+ 73%|███████▎  | 729/1000 [00:14<00:05, 53.13it/s]
+ 74%|███████▎  | 735/1000 [00:14<00:04, 53.13it/s]
+ 74%|███████▍  | 741/1000 [00:14<00:04, 53.10it/s]
+ 75%|███████▍  | 747/1000 [00:14<00:04, 53.16it/s]
+ 75%|███████▌  | 753/1000 [00:14<00:04, 53.22it/s]
+ 76%|███████▌  | 759/1000 [00:14<00:04, 53.18it/s]
+ 76%|███████▋  | 765/1000 [00:14<00:04, 53.20it/s]
+ 77%|███████▋  | 771/1000 [00:14<00:04, 53.18it/s]
+ 78%|███████▊  | 777/1000 [00:14<00:04, 53.22it/s]
+ 78%|███████▊  | 783/1000 [00:15<00:04, 53.20it/s]
+ 79%|███████▉  | 789/1000 [00:15<00:03, 53.20it/s]
+ 80%|███████▉  | 795/1000 [00:15<00:03, 53.09it/s]
+ 80%|████████  | 801/1000 [00:15<00:03, 53.06it/s]
+ 81%|████████  | 807/1000 [00:15<00:03, 53.10it/s]
+ 81%|████████▏ | 813/1000 [00:15<00:03, 53.04it/s]
+ 82%|████████▏ | 819/1000 [00:15<00:03, 53.07it/s]
+ 82%|████████▎ | 825/1000 [00:15<00:03, 53.06it/s]
+ 83%|████████▎ | 831/1000 [00:15<00:03, 53.14it/s]
+ 84%|████████▎ | 837/1000 [00:16<00:03, 53.20it/s]
+ 84%|████████▍ | 843/1000 [00:16<00:02, 53.15it/s]
+ 85%|████████▍ | 849/1000 [00:16<00:02, 53.15it/s]
+ 86%|████████▌ | 855/1000 [00:16<00:02, 53.15it/s]
+ 86%|████████▌ | 861/1000 [00:16<00:02, 53.15it/s]
+ 87%|████████▋ | 867/1000 [00:16<00:02, 53.16it/s]
+ 87%|████████▋ | 873/1000 [00:16<00:02, 53.16it/s]
+ 88%|████████▊ | 879/1000 [00:16<00:02, 53.14it/s]
+ 88%|████████▊ | 885/1000 [00:16<00:02, 53.12it/s]
+ 89%|████████▉ | 891/1000 [00:17<00:02, 53.16it/s]
+ 90%|████████▉ | 897/1000 [00:17<00:01, 53.19it/s]
+ 90%|█████████ | 903/1000 [00:17<00:01, 53.15it/s]
+ 91%|█████████ | 909/1000 [00:17<00:01, 53.12it/s]
+ 92%|█████████▏| 915/1000 [00:17<00:01, 53.14it/s]
+ 92%|█████████▏| 921/1000 [00:17<00:01, 53.13it/s]
+ 93%|█████████▎| 927/1000 [00:17<00:01, 53.22it/s]
+ 93%|█████████▎| 933/1000 [00:17<00:01, 53.25it/s]
+ 94%|█████████▍| 939/1000 [00:17<00:01, 53.25it/s]
+ 94%|█████████▍| 945/1000 [00:18<00:01, 53.20it/s]
+ 95%|█████████▌| 951/1000 [00:18<00:00, 53.19it/s]
+ 96%|█████████▌| 957/1000 [00:18<00:00, 53.19it/s]
+ 96%|█████████▋| 963/1000 [00:18<00:00, 53.23it/s]
+ 97%|█████████▋| 969/1000 [00:18<00:00, 53.28it/s]
+ 98%|█████████▊| 975/1000 [00:18<00:00, 53.32it/s]
+ 98%|█████████▊| 981/1000 [00:18<00:00, 53.33it/s]
+ 99%|█████████▊| 987/1000 [00:18<00:00, 53.25it/s]
+ 99%|█████████▉| 993/1000 [00:18<00:00, 53.25it/s]
+100%|█████████▉| 999/1000 [00:19<00:00, 53.15it/s]
+100%|██████████| 1000/1000 [00:19<00:00, 52.32it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 160.43it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 284.67it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 15%|█▌        | 15/100 [00:00<00:00, 140.45it/s]
+ 30%|███       | 30/100 [00:00<00:00, 142.80it/s]
+ 45%|████▌     | 45/100 [00:00<00:00, 143.72it/s]
+ 60%|██████    | 60/100 [00:00<00:00, 143.97it/s]
+ 75%|███████▌  | 75/100 [00:00<00:00, 144.42it/s]
+ 90%|█████████ | 90/100 [00:00<00:00, 144.53it/s]
+100%|██████████| 100/100 [00:00<00:00, 144.06it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/196 [00:00<?, ?it/s]
+  9%|▊         | 17/196 [00:00<00:01, 161.10it/s]
+ 17%|█▋        | 34/196 [00:00<00:00, 165.00it/s]
+ 26%|██▌       | 51/196 [00:00<00:00, 165.31it/s]
+ 35%|███▍      | 68/196 [00:00<00:00, 165.16it/s]
+ 43%|████▎     | 85/196 [00:00<00:00, 165.17it/s]
+ 52%|█████▏    | 102/196 [00:00<00:00, 165.22it/s]
+ 61%|██████    | 119/196 [00:00<00:00, 165.47it/s]
+ 69%|██████▉   | 136/196 [00:00<00:00, 165.60it/s]
+ 78%|███████▊  | 153/196 [00:00<00:00, 165.42it/s]
+ 87%|████████▋ | 170/196 [00:01<00:00, 165.41it/s]
+ 95%|█████████▌| 187/196 [00:01<00:00, 165.53it/s]
+100%|██████████| 196/196 [00:01<00:00, 165.27it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/datasets/builder.py:363: UserWarning: split argument ignored for `caltech101`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 12%|█▏        | 12/102 [00:00<00:00, 110.68it/s]
+ 24%|██▎       | 24/102 [00:00<00:00, 111.43it/s]
+ 35%|███▌      | 36/102 [00:00<00:00, 111.35it/s]
+ 47%|████▋     | 48/102 [00:00<00:00, 111.49it/s]
+ 59%|█████▉    | 60/102 [00:00<00:00, 111.72it/s]
+ 71%|███████   | 72/102 [00:00<00:00, 111.98it/s]
+ 82%|████████▏ | 84/102 [00:00<00:00, 112.01it/s]
+ 94%|█████████▍| 96/102 [00:00<00:00, 112.01it/s]
+100%|██████████| 102/102 [00:00<00:00, 111.74it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/37 [00:00<?, ?it/s]
+ 92%|█████████▏| 34/37 [00:00<00:00, 337.26it/s]
+100%|██████████| 37/37 [00:00<00:00, 336.92it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/102 [00:00<?, ?it/s]
+ 20%|█▉        | 20/102 [00:00<00:00, 199.47it/s]
+ 40%|████      | 41/102 [00:00<00:00, 201.13it/s]
+ 61%|██████    | 62/102 [00:00<00:00, 201.95it/s]
+ 81%|████████▏ | 83/102 [00:00<00:00, 202.43it/s]
+100%|██████████| 102/102 [00:00<00:00, 202.14it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/47 [00:00<?, ?it/s]
+ 57%|█████▋    | 27/47 [00:00<00:00, 261.75it/s]
+100%|██████████| 47/47 [00:00<00:00, 262.43it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/datasets/builder.py:383: UserWarning: split argument ignored for `eurosat`, there are no pre-defined train/test splits for this dataset
+  warnings.warn(f"split argument ignored for `{dataset_name}`, there are no pre-defined train/test splits for this dataset")
+
+  0%|          | 0/10 [00:00<?, ?it/s]
+100%|██████████| 10/10 [00:00<00:00, 285.85it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/100 [00:00<?, ?it/s]
+ 18%|█▊        | 18/100 [00:00<00:00, 175.98it/s]
+ 37%|███▋      | 37/100 [00:00<00:00, 179.23it/s]
+ 56%|█████▌    | 56/100 [00:00<00:00, 179.89it/s]
+ 74%|███████▍  | 74/100 [00:00<00:00, 179.86it/s]
+ 93%|█████████▎| 93/100 [00:00<00:00, 180.01it/s]
+100%|██████████| 100/100 [00:00<00:00, 179.53it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|██████████| 2/2 [00:00<00:00, 203.96it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+  2%|▎         | 5/200 [00:00<00:04, 45.03it/s]
+  5%|▌         | 10/200 [00:00<00:04, 46.15it/s]
+  8%|▊         | 15/200 [00:00<00:03, 46.44it/s]
+ 10%|█         | 20/200 [00:00<00:03, 46.65it/s]
+ 12%|█▎        | 25/200 [00:00<00:03, 46.79it/s]
+ 15%|█▌        | 30/200 [00:00<00:03, 46.85it/s]
+ 18%|█▊        | 35/200 [00:00<00:03, 46.87it/s]
+ 20%|██        | 40/200 [00:00<00:03, 46.86it/s]
+ 22%|██▎       | 45/200 [00:00<00:03, 46.85it/s]
+ 25%|██▌       | 50/200 [00:01<00:03, 46.82it/s]
+ 28%|██▊       | 55/200 [00:01<00:03, 46.70it/s]
+ 30%|███       | 60/200 [00:01<00:02, 46.70it/s]
+ 32%|███▎      | 65/200 [00:01<00:02, 46.74it/s]
+ 35%|███▌      | 70/200 [00:01<00:02, 46.71it/s]
+ 38%|███▊      | 75/200 [00:01<00:02, 46.82it/s]
+ 40%|████      | 80/200 [00:01<00:02, 47.00it/s]
+ 42%|████▎     | 85/200 [00:01<00:02, 47.15it/s]
+ 45%|████▌     | 90/200 [00:01<00:02, 47.08it/s]
+ 48%|████▊     | 95/200 [00:02<00:02, 47.01it/s]
+ 50%|█████     | 100/200 [00:02<00:02, 47.07it/s]
+ 52%|█████▎    | 105/200 [00:02<00:02, 47.15it/s]
+ 55%|█████▌    | 110/200 [00:02<00:01, 47.18it/s]
+ 57%|█████▊    | 115/200 [00:02<00:01, 47.14it/s]
+ 60%|██████    | 120/200 [00:02<00:01, 47.19it/s]
+ 62%|██████▎   | 125/200 [00:02<00:01, 47.12it/s]
+ 65%|██████▌   | 130/200 [00:02<00:01, 47.19it/s]
+ 68%|██████▊   | 135/200 [00:02<00:01, 47.18it/s]
+ 70%|███████   | 141/200 [00:02<00:01, 48.96it/s]
+ 74%|███████▎  | 147/200 [00:03<00:01, 50.39it/s]
+ 76%|███████▋  | 153/200 [00:03<00:00, 51.35it/s]
+ 80%|███████▉  | 159/200 [00:03<00:00, 51.98it/s]
+ 82%|████████▎ | 165/200 [00:03<00:00, 52.40it/s]
+ 86%|████████▌ | 171/200 [00:03<00:00, 52.70it/s]
+ 88%|████████▊ | 177/200 [00:03<00:00, 52.90it/s]
+ 92%|█████████▏| 183/200 [00:03<00:00, 53.10it/s]
+ 94%|█████████▍| 189/200 [00:03<00:00, 53.15it/s]
+ 98%|█████████▊| 195/200 [00:04<00:00, 53.28it/s]
+100%|██████████| 200/200 [00:04<00:00, 48.85it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/open_clip/factory.py:388: UserWarning: These pretrained weights were trained with QuickGELU activation but the model config does not have that enabled. Consider using a model config with a "-quickgelu" suffix or enable with a flag.
+  warnings.warn(
+/mnt/raid10/ak-research-01/ak-research-01/codes/Adversarial-attack/CLIP_benchmark/_29sep/models/open_clip.py:12: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(pretrained, map_location=torch.device('cpu'))
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+  1%|          | 6/1000 [00:00<00:19, 51.76it/s]
+  1%|          | 12/1000 [00:00<00:18, 52.65it/s]
+  2%|▏         | 18/1000 [00:00<00:18, 52.95it/s]
+  2%|▏         | 24/1000 [00:00<00:18, 53.05it/s]
+  3%|▎         | 30/1000 [00:00<00:18, 53.12it/s]
+  4%|▎         | 36/1000 [00:00<00:18, 53.10it/s]
+  4%|▍         | 42/1000 [00:00<00:18, 53.09it/s]
+  5%|▍         | 48/1000 [00:00<00:17, 53.08it/s]
+  5%|▌         | 54/1000 [00:01<00:17, 53.09it/s]
+  6%|▌         | 60/1000 [00:01<00:17, 53.05it/s]
+  7%|▋         | 66/1000 [00:01<00:17, 53.08it/s]
+  7%|▋         | 72/1000 [00:01<00:17, 53.07it/s]
+  8%|▊         | 78/1000 [00:01<00:17, 52.97it/s]
+  8%|▊         | 84/1000 [00:01<00:17, 52.63it/s]
+  9%|▉         | 90/1000 [00:01<00:17, 52.22it/s]
+ 10%|▉         | 96/1000 [00:01<00:17, 52.01it/s]
+ 10%|█         | 102/1000 [00:01<00:17, 52.12it/s]
+ 11%|█         | 108/1000 [00:02<00:17, 52.39it/s]
+ 11%|█▏        | 114/1000 [00:02<00:16, 52.68it/s]
+ 12%|█▏        | 120/1000 [00:02<00:16, 52.81it/s]
+ 13%|█▎        | 126/1000 [00:02<00:16, 52.89it/s]
+ 13%|█▎        | 132/1000 [00:02<00:16, 53.00it/s]
+ 14%|█▍        | 138/1000 [00:02<00:16, 53.06it/s]
+ 14%|█▍        | 144/1000 [00:02<00:16, 53.13it/s]
+ 15%|█▌        | 150/1000 [00:02<00:15, 53.23it/s]
+ 16%|█▌        | 156/1000 [00:02<00:15, 53.26it/s]
+ 16%|█▌        | 162/1000 [00:03<00:15, 53.20it/s]
+ 17%|█▋        | 168/1000 [00:03<00:15, 53.14it/s]
+ 17%|█▋        | 174/1000 [00:03<00:15, 53.14it/s]
+ 18%|█▊        | 180/1000 [00:03<00:15, 53.11it/s]
+ 19%|█▊        | 186/1000 [00:03<00:15, 53.06it/s]
+ 19%|█▉        | 192/1000 [00:03<00:15, 53.05it/s]
+ 20%|█▉        | 198/1000 [00:03<00:15, 53.02it/s]
+ 20%|██        | 204/1000 [00:03<00:15, 52.90it/s]
+ 21%|██        | 210/1000 [00:03<00:14, 52.86it/s]
+ 22%|██▏       | 216/1000 [00:04<00:14, 52.91it/s]
+ 22%|██▏       | 222/1000 [00:04<00:14, 52.90it/s]
+ 23%|██▎       | 228/1000 [00:04<00:14, 52.99it/s]
+ 23%|██▎       | 234/1000 [00:04<00:14, 53.03it/s]
+ 24%|██▍       | 240/1000 [00:04<00:14, 52.97it/s]
+ 25%|██▍       | 246/1000 [00:04<00:14, 53.02it/s]
+ 25%|██▌       | 252/1000 [00:04<00:14, 53.05it/s]
+ 26%|██▌       | 258/1000 [00:04<00:13, 53.11it/s]
+ 26%|██▋       | 264/1000 [00:04<00:13, 53.14it/s]
+ 27%|██▋       | 270/1000 [00:05<00:13, 53.02it/s]
+ 28%|██▊       | 276/1000 [00:05<00:13, 53.08it/s]
+ 28%|██▊       | 282/1000 [00:05<00:13, 53.18it/s]
+ 29%|██▉       | 288/1000 [00:05<00:13, 53.24it/s]
+ 29%|██▉       | 294/1000 [00:05<00:13, 53.38it/s]
+ 30%|███       | 300/1000 [00:05<00:13, 53.35it/s]
+ 31%|███       | 306/1000 [00:05<00:13, 53.34it/s]
+ 31%|███       | 312/1000 [00:05<00:12, 53.41it/s]
+ 32%|███▏      | 318/1000 [00:05<00:12, 53.40it/s]
+ 32%|███▏      | 324/1000 [00:06<00:12, 53.28it/s]
+ 33%|███▎      | 330/1000 [00:06<00:12, 53.19it/s]
+ 34%|███▎      | 336/1000 [00:06<00:12, 53.26it/s]
+ 34%|███▍      | 342/1000 [00:06<00:12, 53.34it/s]
+ 35%|███▍      | 348/1000 [00:06<00:12, 53.39it/s]
+ 35%|███▌      | 354/1000 [00:06<00:12, 53.27it/s]
+ 36%|███▌      | 360/1000 [00:06<00:12, 53.29it/s]
+ 37%|███▋      | 366/1000 [00:06<00:11, 53.35it/s]
+ 37%|███▋      | 372/1000 [00:07<00:11, 53.38it/s]
+ 38%|███▊      | 378/1000 [00:07<00:11, 53.33it/s]
+ 38%|███▊      | 384/1000 [00:07<00:11, 53.18it/s]
+ 39%|███▉      | 390/1000 [00:07<00:11, 53.22it/s]
+ 40%|███▉      | 396/1000 [00:07<00:11, 53.29it/s]
+ 40%|████      | 402/1000 [00:07<00:11, 53.36it/s]
+ 41%|████      | 408/1000 [00:07<00:11, 53.39it/s]
+ 41%|████▏     | 414/1000 [00:07<00:10, 53.38it/s]
+ 42%|████▏     | 420/1000 [00:07<00:10, 53.40it/s]
+ 43%|████▎     | 426/1000 [00:08<00:10, 53.42it/s]
+ 43%|████▎     | 432/1000 [00:08<00:10, 53.48it/s]
+ 44%|████▍     | 438/1000 [00:08<00:10, 53.50it/s]
+ 44%|████▍     | 444/1000 [00:08<00:10, 53.37it/s]
+ 45%|████▌     | 450/1000 [00:08<00:10, 53.39it/s]
+ 46%|████▌     | 456/1000 [00:08<00:10, 53.41it/s]
+ 46%|████▌     | 462/1000 [00:08<00:10, 53.42it/s]
+ 47%|████▋     | 468/1000 [00:08<00:09, 53.39it/s]
+ 47%|████▋     | 474/1000 [00:08<00:09, 53.47it/s]
+ 48%|████▊     | 480/1000 [00:09<00:09, 53.43it/s]
+ 49%|████▊     | 486/1000 [00:09<00:09, 53.41it/s]
+ 49%|████▉     | 492/1000 [00:09<00:09, 53.40it/s]
+ 50%|████▉     | 498/1000 [00:09<00:09, 53.35it/s]
+ 50%|█████     | 504/1000 [00:09<00:09, 53.34it/s]
+ 51%|█████     | 510/1000 [00:09<00:09, 53.29it/s]
+ 52%|█████▏    | 516/1000 [00:09<00:09, 53.30it/s]
+ 52%|█████▏    | 522/1000 [00:09<00:08, 53.35it/s]
+ 53%|█████▎    | 528/1000 [00:09<00:08, 53.39it/s]
+ 53%|█████▎    | 534/1000 [00:10<00:08, 53.36it/s]
+ 54%|█████▍    | 540/1000 [00:10<00:08, 53.42it/s]
+ 55%|█████▍    | 546/1000 [00:10<00:08, 53.41it/s]
+ 55%|█████▌    | 552/1000 [00:10<00:08, 53.32it/s]
+ 56%|█████▌    | 558/1000 [00:10<00:08, 53.35it/s]
+ 56%|█████▋    | 564/1000 [00:10<00:08, 53.40it/s]
+ 57%|█████▋    | 570/1000 [00:10<00:08, 53.33it/s]
+ 58%|█████▊    | 576/1000 [00:10<00:07, 53.32it/s]
+ 58%|█████▊    | 582/1000 [00:10<00:07, 53.39it/s]
+ 59%|█████▉    | 588/1000 [00:11<00:07, 53.37it/s]
+ 59%|█████▉    | 594/1000 [00:11<00:07, 53.32it/s]
+ 60%|██████    | 600/1000 [00:11<00:07, 53.36it/s]
+ 61%|██████    | 606/1000 [00:11<00:07, 53.34it/s]
+ 61%|██████    | 612/1000 [00:11<00:07, 53.32it/s]
+ 62%|██████▏   | 618/1000 [00:11<00:07, 53.39it/s]
+ 62%|██████▏   | 624/1000 [00:11<00:07, 53.37it/s]
+ 63%|██████▎   | 630/1000 [00:11<00:06, 53.43it/s]
+ 64%|██████▎   | 636/1000 [00:11<00:06, 53.33it/s]
+ 64%|██████▍   | 642/1000 [00:12<00:06, 53.29it/s]
+ 65%|██████▍   | 648/1000 [00:12<00:06, 53.38it/s]
+ 65%|██████▌   | 654/1000 [00:12<00:06, 53.34it/s]
+ 66%|██████▌   | 660/1000 [00:12<00:06, 53.40it/s]
+ 67%|██████▋   | 666/1000 [00:12<00:06, 53.41it/s]
+ 67%|██████▋   | 672/1000 [00:12<00:06, 53.39it/s]
+ 68%|██████▊   | 678/1000 [00:12<00:06, 53.41it/s]
+ 68%|██████▊   | 684/1000 [00:12<00:05, 53.41it/s]
+ 69%|██████▉   | 690/1000 [00:12<00:05, 53.43it/s]
+ 70%|██████▉   | 696/1000 [00:13<00:05, 53.36it/s]
+ 70%|███████   | 702/1000 [00:13<00:05, 53.43it/s]
+ 71%|███████   | 708/1000 [00:13<00:05, 53.40it/s]
+ 71%|███████▏  | 714/1000 [00:13<00:05, 53.38it/s]
+ 72%|███████▏  | 720/1000 [00:13<00:05, 53.38it/s]
+ 73%|███████▎  | 726/1000 [00:13<00:05, 53.35it/s]
+ 73%|███████▎  | 732/1000 [00:13<00:05, 53.37it/s]
+ 74%|███████▍  | 738/1000 [00:13<00:04, 53.38it/s]
+ 74%|███████▍  | 744/1000 [00:13<00:04, 53.39it/s]
+ 75%|███████▌  | 750/1000 [00:14<00:04, 53.44it/s]
+ 76%|███████▌  | 756/1000 [00:14<00:04, 53.51it/s]
+ 76%|███████▌  | 762/1000 [00:14<00:04, 53.39it/s]
+ 77%|███████▋  | 768/1000 [00:14<00:04, 53.44it/s]
+ 77%|███████▋  | 774/1000 [00:14<00:04, 53.42it/s]
+ 78%|███████▊  | 780/1000 [00:14<00:04, 53.44it/s]
+ 79%|███████▊  | 786/1000 [00:14<00:04, 53.43it/s]
+ 79%|███████▉  | 792/1000 [00:14<00:03, 53.31it/s]
+ 80%|███████▉  | 798/1000 [00:14<00:03, 53.32it/s]
+ 80%|████████  | 804/1000 [00:15<00:03, 53.33it/s]
+ 81%|████████  | 810/1000 [00:15<00:03, 53.33it/s]
+ 82%|████████▏ | 816/1000 [00:15<00:03, 53.30it/s]
+ 82%|████████▏ | 822/1000 [00:15<00:03, 53.31it/s]
+ 83%|████████▎ | 828/1000 [00:15<00:03, 53.37it/s]
+ 83%|████████▎ | 834/1000 [00:15<00:03, 53.44it/s]
+ 84%|████████▍ | 840/1000 [00:15<00:02, 53.47it/s]
+ 85%|████████▍ | 846/1000 [00:15<00:02, 53.42it/s]
+ 85%|████████▌ | 852/1000 [00:16<00:02, 53.47it/s]
+ 86%|████████▌ | 858/1000 [00:16<00:02, 53.37it/s]
+ 86%|████████▋ | 864/1000 [00:16<00:02, 53.40it/s]
+ 87%|████████▋ | 870/1000 [00:16<00:02, 53.39it/s]
+ 88%|████████▊ | 876/1000 [00:16<00:02, 53.43it/s]
+ 88%|████████▊ | 882/1000 [00:16<00:02, 53.43it/s]
+ 89%|████████▉ | 888/1000 [00:16<00:02, 53.36it/s]
+ 89%|████████▉ | 894/1000 [00:16<00:01, 53.44it/s]
+ 90%|█████████ | 900/1000 [00:16<00:01, 53.42it/s]
+ 91%|█████████ | 906/1000 [00:17<00:01, 53.42it/s]
+ 91%|█████████ | 912/1000 [00:17<00:01, 53.42it/s]
+ 92%|█████████▏| 918/1000 [00:17<00:01, 53.41it/s]
+ 92%|█████████▏| 924/1000 [00:17<00:01, 53.40it/s]
+ 93%|█████████▎| 930/1000 [00:17<00:01, 53.44it/s]
+ 94%|█████████▎| 936/1000 [00:17<00:01, 53.45it/s]
+ 94%|█████████▍| 942/1000 [00:17<00:01, 53.44it/s]
+ 95%|█████████▍| 948/1000 [00:17<00:00, 53.45it/s]
+ 95%|█████████▌| 954/1000 [00:17<00:00, 53.47it/s]
+ 96%|█████████▌| 960/1000 [00:18<00:00, 53.46it/s]
+ 97%|█████████▋| 966/1000 [00:18<00:00, 53.48it/s]
+ 97%|█████████▋| 972/1000 [00:18<00:00, 53.52it/s]
+ 98%|█████████▊| 978/1000 [00:18<00:00, 53.53it/s]
+ 98%|█████████▊| 984/1000 [00:18<00:00, 53.53it/s]
+ 99%|█████████▉| 990/1000 [00:18<00:00, 53.50it/s]
+100%|█████████▉| 996/1000 [00:18<00:00, 53.40it/s]
+100%|██████████| 1000/1000 [00:18<00:00, 53.26it/s]
+/home/ak-research-01/miniconda3/envs/amir/lib/python3.9/site-packages/sklearn/metrics/_classification.py:2399: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")

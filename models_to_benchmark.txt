@@ -1,0 +1,4 @@
+/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-laion2B-imagenet100/final_models/ViT-B-32-laion2B_openai_imagenet100_l2_pgd_FARE_LAION_eps2_J8fdm_ViT-B-32-laion2B_openai_imagenet100_l2_pgd_FARE_LAION_eps2_J8fdm.pt
+/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-laion2B-imagenet100/final_models/ViT-B-32-laion2B_openai_imagenet100_l2_pgd_FARE_LAION_eps4_0jbCF_ViT-B-32-laion2B_openai_imagenet100_l2_pgd_FARE_LAION_eps4_0jbCF.pt
+/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-laion2B-imagenet100/final_models/ViT-B-32-laion2B_openai_imagenet100_l2_pgd_LORE_LAION_eps2_Pu96E_ViT-B-32-laion2B_openai_imagenet100_l2_pgd_LORE_LAION_eps2_Pu96E.pt
+/YOUR_ROOT_PATH/checkpoints/final/ViT-B-32-laion2B-imagenet100/final_models/ViT-B-32-laion2B_openai_imagenet100_l2_pgd_LORE_LAION_eps4_pbz3p_ViT-B-32-laion2B_openai_imagenet100_l2_pgd_LORE_LAION_eps4_pbz3p.pt
